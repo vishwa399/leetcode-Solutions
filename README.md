@@ -55,6 +55,7 @@
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -129,6 +130,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/vishwa399/leetcode-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2027-minimum-moves-to-convert-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/2027-minimum-moves-to-convert-string) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -170,6 +172,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Counting
 |  |
 | ------- |
@@ -192,6 +195,7 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Polygons
 |  |
 | ------- |
