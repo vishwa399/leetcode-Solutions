@@ -16,6 +16,7 @@
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/vishwa399/leetcode-Solutions/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [2578-split-with-minimum-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2578-split-with-minimum-sum) |
 | [2591-distribute-money-to-maximum-children](https://github.com/vishwa399/leetcode-Solutions/tree/master/2591-distribute-money-to-maximum-children) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -155,6 +156,7 @@
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/vishwa399/leetcode-Solutions/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [2578-split-with-minimum-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2578-split-with-minimum-sum) |
 | [2591-distribute-money-to-maximum-children](https://github.com/vishwa399/leetcode-Solutions/tree/master/2591-distribute-money-to-maximum-children) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
