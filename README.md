@@ -40,6 +40,7 @@
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/vishwa399/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
@@ -89,6 +90,7 @@
 | [0409-longest-palindrome](https://github.com/vishwa399/leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/vishwa399/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
