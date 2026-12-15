@@ -53,6 +53,7 @@
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vishwa399/leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -120,6 +121,7 @@
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
