@@ -78,6 +78,7 @@
 | [0942-di-string-match](https://github.com/vishwa399/leetcode-Solutions/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwa399/leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Recursion
@@ -118,6 +119,7 @@
 | [1323-maximum-69-number](https://github.com/vishwa399/leetcode-Solutions/tree/master/1323-maximum-69-number) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
