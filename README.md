@@ -73,6 +73,7 @@
 | [0409-longest-palindrome](https://github.com/vishwa399/leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/vishwa399/leetcode-Solutions/tree/master/0942-di-string-match) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/vishwa399/leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
 | [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
@@ -110,6 +111,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vishwa399/leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/vishwa399/leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -153,6 +155,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/vishwa399/leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
