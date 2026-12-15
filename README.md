@@ -61,6 +61,7 @@
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vishwa399/leetcode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/vishwa399/leetcode-Solutions/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -145,6 +146,7 @@
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/vishwa399/leetcode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/vishwa399/leetcode-Solutions/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
