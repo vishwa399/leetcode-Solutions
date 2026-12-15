@@ -42,6 +42,7 @@
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/vishwa399/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/vishwa399/leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -94,6 +95,7 @@
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/vishwa399/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/vishwa399/leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
