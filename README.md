@@ -22,6 +22,7 @@
 | [1025-divisor-game](https://github.com/vishwa399/leetcode-Solutions/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/vishwa399/leetcode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Memoization
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0119-pascals-triangle-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishwa399/leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -48,6 +50,7 @@
 | ------- |
 | [0392-is-subsequence](https://github.com/vishwa399/leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Recursion
 |  |
 | ------- |
@@ -68,4 +71,8 @@
 |  |
 | ------- |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
+## Greedy
+|  |
+| ------- |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 <!---LeetCode Topics End-->
