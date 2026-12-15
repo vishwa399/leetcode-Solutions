@@ -52,6 +52,7 @@
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vishwa399/leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -116,6 +117,7 @@
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwa399/leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/vishwa399/leetcode-Solutions/tree/master/1323-maximum-69-number) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -156,6 +158,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/vishwa399/leetcode-Solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1710-maximum-units-on-a-truck](https://github.com/vishwa399/leetcode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 ## Counting
 |  |
 | ------- |
