@@ -46,6 +46,7 @@
 | [0860-lemonade-change](https://github.com/vishwa399/leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/vishwa399/leetcode-Solutions/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -103,6 +104,7 @@
 | [0860-lemonade-change](https://github.com/vishwa399/leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/vishwa399/leetcode-Solutions/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -141,6 +143,7 @@
 | [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwa399/leetcode-Solutions/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/vishwa399/leetcode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Counting
 |  |
 | ------- |
