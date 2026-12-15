@@ -89,6 +89,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/vishwa399/leetcode-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2027-minimum-moves-to-convert-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/2027-minimum-moves-to-convert-string) |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/vishwa399/leetcode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Recursion
 |  |
@@ -137,6 +138,7 @@
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vishwa399/leetcode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vishwa399/leetcode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/vishwa399/leetcode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
