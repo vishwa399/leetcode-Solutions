@@ -38,6 +38,7 @@
 | [0119-pascals-triangle-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishwa399/leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+| [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
@@ -52,6 +53,7 @@
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/vishwa399/leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 ## String
 |  |
 | ------- |
@@ -84,6 +86,7 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/vishwa399/leetcode-Solutions/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -119,6 +122,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+| [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
 | ------- |
@@ -131,4 +135,8 @@
 |  |
 | ------- |
 | [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/vishwa399/leetcode-Solutions/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
