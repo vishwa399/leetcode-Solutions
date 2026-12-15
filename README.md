@@ -77,6 +77,7 @@
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/vishwa399/leetcode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -186,10 +187,12 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwa399/leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Enumeration
 |  |
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/vishwa399/leetcode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [3745-maximize-expression-of-three-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Divide and Conquer
 |  |
@@ -245,6 +248,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishwa399/leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Counting
 |  |
 | ------- |
