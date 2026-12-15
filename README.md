@@ -10,6 +10,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -18,4 +19,5 @@
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
