@@ -74,6 +74,7 @@
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/vishwa399/leetcode-Solutions/tree/master/3074-apple-redistribution-into-boxes) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/vishwa399/leetcode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -177,6 +178,7 @@
 | [3074-apple-redistribution-into-boxes](https://github.com/vishwa399/leetcode-Solutions/tree/master/3074-apple-redistribution-into-boxes) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/vishwa399/leetcode-Solutions/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/vishwa399/leetcode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Enumeration
 |  |
 | ------- |
@@ -210,6 +212,7 @@
 | [0409-longest-palindrome](https://github.com/vishwa399/leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/vishwa399/leetcode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Sorting
 |  |
 | ------- |
