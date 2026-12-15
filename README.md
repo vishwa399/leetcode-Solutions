@@ -19,6 +19,7 @@
 | [2600-k-items-with-the-maximum-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2864-maximum-odd-binary-number](https://github.com/vishwa399/leetcode-Solutions/tree/master/2864-maximum-odd-binary-number) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -188,6 +189,7 @@
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/vishwa399/leetcode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Enumeration
 |  |
 | ------- |
