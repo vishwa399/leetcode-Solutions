@@ -59,6 +59,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vishwa399/leetcode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vishwa399/leetcode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -141,6 +142,7 @@
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/vishwa399/leetcode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/vishwa399/leetcode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -186,6 +188,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/vishwa399/leetcode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vishwa399/leetcode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Counting
 |  |
 | ------- |
@@ -213,4 +216,8 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 <!---LeetCode Topics End-->
