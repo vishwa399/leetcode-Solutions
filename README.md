@@ -62,6 +62,7 @@
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/vishwa399/leetcode-Solutions/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -147,6 +148,7 @@
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/vishwa399/leetcode-Solutions/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
@@ -169,6 +171,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vishwa399/leetcode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Binary Tree
 |  |
 | ------- |
@@ -195,6 +198,7 @@
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/vishwa399/leetcode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Counting
 |  |
 | ------- |
@@ -231,4 +235,8 @@
 |  |
 | ------- |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vishwa399/leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+## Prefix Sum
+|  |
+| ------- |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/vishwa399/leetcode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 <!---LeetCode Topics End-->
