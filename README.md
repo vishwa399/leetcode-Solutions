@@ -109,6 +109,7 @@
 | [2864-maximum-odd-binary-number](https://github.com/vishwa399/leetcode-Solutions/tree/master/2864-maximum-odd-binary-number) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/vishwa399/leetcode-Solutions/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 ## Recursion
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/vishwa399/leetcode-Solutions/tree/master/3074-apple-redistribution-into-boxes) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/vishwa399/leetcode-Solutions/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 ## Enumeration
 |  |
 | ------- |
