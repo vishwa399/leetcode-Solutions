@@ -83,6 +83,7 @@
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [1903-largest-odd-number-in-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/vishwa399/leetcode-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Recursion
 |  |
@@ -125,6 +126,7 @@
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/vishwa399/leetcode-Solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vishwa399/leetcode-Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/vishwa399/leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/vishwa399/leetcode-Solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
