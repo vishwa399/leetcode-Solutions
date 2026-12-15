@@ -46,6 +46,7 @@
 | [0190-reverse-bits](https://github.com/vishwa399/leetcode-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/vishwa399/leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/vishwa399/leetcode-Solutions/tree/master/0338-counting-bits) |
+| [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Two Pointers
 |  |
@@ -56,6 +57,7 @@
 | ------- |
 | [0392-is-subsequence](https://github.com/vishwa399/leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [1668-maximum-repeating-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1668-maximum-repeating-substring) |
+| [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Recursion
 |  |
@@ -92,6 +94,7 @@
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/vishwa399/leetcode-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/vishwa399/leetcode-Solutions/tree/master/0191-number-of-1-bits) |
+| [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 ## Tree
 |  |
 | ------- |
@@ -108,6 +111,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+| [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 ## Sorting
 |  |
 | ------- |
@@ -120,4 +124,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+## Sliding Window
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/vishwa399/leetcode-Solutions/tree/master/1763-longest-nice-substring) |
 <!---LeetCode Topics End-->
