@@ -37,6 +37,7 @@
 | [0118-pascals-triangle](https://github.com/vishwa399/leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/vishwa399/leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishwa399/leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwa399/leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/vishwa399/leetcode-Solutions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vishwa399/leetcode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -98,4 +100,20 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vishwa399/leetcode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishwa399/leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
